@@ -1,6 +1,3 @@
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=rect&height=75&section=header&reversal=false&text=Hey,%20welcome%20to%20my%20Github&fontSize=45&fontColor=FFFFFF&fontAlign=50&fontAlignY=71&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  />
-</div>
 
 ###
 
